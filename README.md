@@ -1,9 +1,9 @@
-# Construction DPR Dashboard
+Construction DPR Dashboard
 
 A simple web dashboard to manage **Daily Progress Reports (DPR)** for construction projects.
 The application allows users to log in, view projects, and submit daily progress reports with details and photos.
 
-## 🚀 Features
+🚀 Features
 
 * Login page for user authentication
 * Project dashboard displaying all construction projects
@@ -13,7 +13,7 @@ The application allows users to log in, view projects, and submit daily progress
 * Responsive design for mobile and desktop
 * Project cards with hover animation
 
-## 🛠 Tech Stack
+🛠 Tech Stack
 
 * React
 * React Router
@@ -21,7 +21,7 @@ The application allows users to log in, view projects, and submit daily progress
 * CSS
 * Vite
 
-## 📂 Project Structure
+📂 Project Structure
 
 src
 │
@@ -41,7 +41,7 @@ src
 └── main.jsx
 └── index.css
 
-## ⚙️ Installation
+⚙️ Installation
 
 1. Clone the repository
 
@@ -63,7 +63,7 @@ The application will start on:
 
 http://localhost:5173
 
-## 📱 Usage
+📱 Usage
 
 1. Login to access the dashboard
 2. View the list of construction projects
@@ -71,7 +71,7 @@ http://localhost:5173
 4. Enter daily progress details and upload photos
 5. Submit the report
 
-## 🎯 Future Improvements
+🎯 Future Improvements
 
 * Improve UI with better styling and animations
 * User authentication system
@@ -79,6 +79,6 @@ http://localhost:5173
 * DPR history tracking
 * Export reports as PDF
 
-## 👨‍💻 Author
+👨‍💻 Author
 
-Developed as a React mini-project for learning frontend development...in future improvement give realted to frontend only 
+Developed as a React mini-project for learning frontend development.
