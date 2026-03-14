@@ -45,8 +45,6 @@ src
 
 1. Clone the repository
 
-git clone https://github.com/your-username/construction-dpr-dashboard.git
-
 2. Navigate to the project folder
 
 cd construction-dpr-dashboard
